@@ -1,0 +1,6 @@
+com\mycompany\app\mylogin\LogoutServlet.class
+com\mycompany\app\mylogin\DatabaseConnection.class
+com\mycompany\app\mylogin\Authenticator.class
+com\mycompany\app\mylogin\JakartaRestConfiguration.class
+com\mycompany\app\mylogin\LoginServlet.class
+com\mycompany\app\mylogin\resources\JakartaEE10Resource.class
